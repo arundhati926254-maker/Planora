@@ -19,3 +19,8 @@ Students forget deadlines and study at the last minute.
 1. Deadline tomorrow? Again? Meet Planora. #PlanItDoItRelax
 2. Timetable, reminders and study timer in one app. #StudentLife
 3. Plan your week in minutes. Download Planora free. #Planora
+## Facebook Ad
+![Planora Facebook Ad](creatives/facebook-ad.png)
+
+## Live Campaign Links
+- **Facebook:** PASTE_YOUR_FACEBOOK_PAGE_LINK
