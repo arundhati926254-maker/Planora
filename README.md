@@ -22,5 +22,4 @@ Students forget deadlines and study at the last minute.
 ## Facebook Ad
 ![Planora Facebook Ad](creatives/facebook-ad.png)
 
-## Live Campaign Links
-- **Facebook:** PASTE_YOUR_FACEBOOK_PAGE_LINK
+
